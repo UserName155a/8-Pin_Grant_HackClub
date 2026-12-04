@@ -14,4 +14,4 @@ OSH Park PCB render
 <img width="1229" height="856" alt="image" src="https://github.com/user-attachments/assets/638be9e9-9232-434c-ab7e-8aee39781e08" />
 
 KiCAD 3D viewer model
-<img width="810" height="529" alt="image" src="https://github.com/user-attachments/assets/6b592d22-7f0c-4d02-86ed-c64cca3e5a39" />
+<img width="1229" height="803" alt="image" src="https://github.com/user-attachments/assets/6b592d22-7f0c-4d02-86ed-c64cca3e5a39" />
