@@ -18,6 +18,7 @@ SSD1306
 11/11 2:04 - 2:36 : Mapped out schematics and finalized
 
 Finished schematics (didn't screenshot the schematics at the time)
+
 <img width="1250" height="885" alt="image" src="https://github.com/user-attachments/assets/3016898c-a2a4-4f77-bda3-d697cc51ee0a" />
 
 11/12 20:22 - 23:45 : Trying to figure out how PCB editor works and trying to connect traces (countless redos)
@@ -25,6 +26,7 @@ Finished schematics (didn't screenshot the schematics at the time)
 11/13 12:00 - 13:37 : Redesigned power management portion of sch
 
 After change
+
 <img width="598" height="774" alt="image" src="https://github.com/user-attachments/assets/e67d7589-13ca-4424-9e6a-5f0a74c550e2" />
 
 11/14 7:04 - 8:44 : Figuring out how PCB editor works
@@ -32,10 +34,12 @@ After change
 11/14 20:21 : 21:54 : Finalized PCB design
 
 KiCAD PCB design
+
 <img width="1229" height="852" alt="image" src="https://github.com/user-attachments/assets/9b915b14-8a04-4d80-8c3f-4b20b62124be" />
 
 11/16 N/A : Part hunting and minor changes
 
 Yikes....
+
 <img width="1430" height="341" alt="image" src="https://github.com/user-attachments/assets/90cfb006-5950-4624-8aba-d63514168861" />
 
