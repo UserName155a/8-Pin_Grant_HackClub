@@ -9,17 +9,23 @@ Original part to use:
 
 <img width="185" height="225" alt="image" src="https://github.com/user-attachments/assets/d913cacf-977b-45de-95ba-745667ad0faf" />
 
+.
+
 11/11 ~9:XX - 12:20? : Figuring out what parts to use and some wiring on schematics (50/50 each I think) and changed direction to a display
 
 SSD1306
 
 <img width="478" height="418" alt="image" src="https://github.com/user-attachments/assets/eea3562a-8014-4745-8557-d69b7bb423e7" />
 
+.
+
 11/11 2:04 - 2:36 : Mapped out schematics and finalized
 
 Finished schematics (didn't screenshot the schematics at the time)
 
 <img width="1250" height="885" alt="image" src="https://github.com/user-attachments/assets/3016898c-a2a4-4f77-bda3-d697cc51ee0a" />
+
+.
 
 11/12 20:22 - 23:45 : Trying to figure out how PCB editor works and trying to connect traces (countless redos)
 
@@ -28,6 +34,8 @@ Finished schematics (didn't screenshot the schematics at the time)
 After change
 
 <img width="598" height="774" alt="image" src="https://github.com/user-attachments/assets/e67d7589-13ca-4424-9e6a-5f0a74c550e2" />
+
+.
 
 11/14 7:04 - 8:44 : Figuring out how PCB editor works
 
