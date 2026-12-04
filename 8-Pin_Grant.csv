@@ -1,5 +1,5 @@
 Qty,Value,Source,Part_Number
-1,JST Conn,https://www.digikey.com/en/products/detail/jst-sales-america-inc/S2B-PH-K-S/926626,455-1719-ND
+1,JST_Conn,https://www.digikey.com/en/products/detail/jst-sales-america-inc/S2B-PH-K-S/926626,455-1719-ND
 1,Battery_Cell,https://www.digikey.com/en/products/detail/jauch-quartz/LP503030JU-PCM-2IC-NTC-MOL-78172-3-50MM/24576803?s=N4IgjCBcoLQJxVAYygFwE4FcCmAaEA9lANrggC6AvpfgEwkgA2AlgA5FVA,1908-LP503030JU+PCM+2IC+NTC+MOL.78172-350MM-ND
 2,.1uF,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJmoHYAOEAq68gFmpAF0CAHAC5QQAZQEAnAJYA7AOYgAvgViUEIZJHTZ8RUiHZgwDSnR78hkURJnylIagAZ2q6OtSZcBYpDIOAdGAABACtAGJmIILCAKrSkgIA8igAsjhoWACu4jiKCgpAA,BC2665CT-ND
 2,4.7uF,https://www.digikey.com/en/products/detail/tdk/FK14X5R1A475KN020/2256804?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRAHZYBWMKkAXQIAcAXKEAZRYCcBLAOwDmIAL4EAbAE4EIZJHTZ8RUiFhgwADknkGzNpE48BwsSABMABljTos1JlwFikMrAB05AAQBWgGK6QVnYAVX5eFgB5FABZHDQsAFduHFERESA,445-5324-ND
@@ -12,5 +12,5 @@ Qty,Value,Source,Part_Number
 2,4.7k,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNMF14FTC4K70/2617354?s=N4IgTCBcDaICwDoDsBrABAJwKYGcCWOALgPYYgC6AvkA,S4.7KCACT-ND
 1,SW_SPDT,https://www.digikey.com/en/products/detail/e-switch/EG1224/502052,EG2585-ND
 1,CH32V003J4M6,https://www.digikey.com/en/products/detail/olimex-ltd/SMD-IC-CH32V003J4M6/26717013?s=N4IgTCBcDaIMYAsDMYBuAGdSQF0C%2BQA,1188-SMDICCH32V003J4M6-ND
-1,333099,Display OLED I2C White 0.96 INCH SSD1306	https://www.digikey.com/en/products/detail/adafruit-industries-llc/326/5353680?s=N4IgTCBcDaIMxgGwgLoF8g,1528-1220-ND
+1,Display,https://www.digikey.com/en/products/detail/adafruit-industries-llc/326/5353680?s=N4IgTCBcDaIMxgGwgLoF8g,1528-1220-ND
 1,MCP73831-2-OT,https://www.digikey.com/en/products/detail/microchip-technology/MCP73831T-2ACI-OT/964301,MCP73831T-2ACI/OTCT-ND
