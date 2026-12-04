@@ -21,6 +21,9 @@ BOM found in .csv file
   Ground plane on both top and bottom
 
 Uhhhh, I think that's it
+
+
+
   
 
 KiCAD PCB design
